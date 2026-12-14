@@ -87,10 +87,10 @@ A key recommendation is **bounded integration, not replacement**. AI companions 
 
 ## Research materials
 
-The original manuscript and presentation are retained separately. Portfolio editions are being reviewed for publication, including academic provenance, personal identifiers and rights to third-party visual materials. [Contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/) for research enquiries.
+**Full research paper:** [Read the portfolio edition (PDF)](paper/Datafication_of_Distress_Portfolio_Edition.pdf). The original academic text and references are preserved; the student identifier has been removed. The presentation remains unpublished. [Contact me via LinkedIn](https://www.linkedin.com/in/joan-lillo-aguirre-a81b40184/) for research enquiries.
 
 - [Conceptual research illustration](figures/datafied-distress-loop.svg)
-- [Selected research references](docs/references.md)
+- [Complete research references](docs/references.md)
 
 ---
 
