@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="t d">
+<title id="t">The feedback loop of datafied distress</title><desc id="d">Distress disclosure leads to AI response, personalised support and repeated use, which creates more emotional data. This is a conceptual framework, not a validated causal model.</desc>
+<rect width="840" height="420" rx="14" fill="#f6f5f0"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="33" font-size="12" font-weight="700" fill="#547268" letter-spacing="2">CONCEPTUAL FRAMEWORK / 2026</text>
+<text x="808" y="33" font-size="12" text-anchor="end" fill="#547268">HUMAN-CENTRED AI</text>
+<g fill="none" stroke="#799589" stroke-width="2.2"><path d="M530 96 C624 96 685 130 685 169"/><path d="M685 239 C685 285 624 320 530 320"/><path d="M310 320 C216 320 155 285 155 239"/><path d="M155 169 C155 130 216 96 310 96"/></g>
+<g fill="#799589"><path d="M680 162 L685 171 690 162Z"/><path d="M537 315 L528 320 537 325Z"/><path d="M150 246 L155 237 160 246Z"/><path d="M303 91 L312 96 303 101Z"/></g>
+<rect x="310" y="62" width="220" height="68" rx="9" fill="#174a3e"/>
+<text x="420" y="85" fill="#bdd8cb" font-size="10" text-anchor="middle" font-weight="700" letter-spacing="1.5">01 / DISCLOSURE</text><text x="420" y="109" fill="#fff" font-size="18" text-anchor="middle" font-weight="700">Distress disclosure</text>
+<rect x="580" y="171" width="210" height="68" rx="9" fill="#fff" stroke="#b8c9bf"/>
+<text x="685" y="194" fill="#547268" font-size="10" text-anchor="middle" font-weight="700" letter-spacing="1.5">02 / INTERACTION</text><text x="685" y="218" fill="#193e34" font-size="18" text-anchor="middle" font-weight="700">AI response</text>
+<rect x="310" y="286" width="220" height="68" rx="9" fill="#fff" stroke="#b8c9bf"/>
+<text x="420" y="309" fill="#547268" font-size="10" text-anchor="middle" font-weight="700" letter-spacing="1.5">03 / ADAPTATION</text><text x="420" y="333" fill="#193e34" font-size="18" text-anchor="middle" font-weight="700">Personalised support</text>
+<rect x="50" y="171" width="210" height="68" rx="9" fill="#efe4d9" stroke="#c7ab96"/>
+<text x="155" y="194" fill="#795335" font-size="10" text-anchor="middle" font-weight="700" letter-spacing="1.5">04 / RETURN</text><text x="155" y="218" fill="#795335" font-size="18" text-anchor="middle" font-weight="700">Repeated use</text>
+<ellipse cx="420" cy="205" rx="135" ry="64" fill="#e2ece5" stroke="#799589" stroke-dasharray="4 5"/>
+<text x="420" y="191" text-anchor="middle" fill="#174a3e" font-size="17" font-weight="700">Behavioural &amp;</text><text x="420" y="213" text-anchor="middle" fill="#174a3e" font-size="17" font-weight="700">emotional data</text><text x="420" y="235" text-anchor="middle" fill="#547268" font-size="12">More information over time</text>
+<text x="420" y="390" font-size="12" text-anchor="middle" fill="#547268">Conceptual synthesis · not an empirically validated causal model</text>
+</g></svg>
