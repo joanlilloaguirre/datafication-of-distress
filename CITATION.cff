@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you refer to this research, please cite the original academic review using the preferred citation."
+title: "The Datafication of Distress — research overview"
+authors:
+  - family-names: "Lillo Aguirre"
+    given-names: "Joan"
+repository-code: "https://github.com/joanlilloaguirre/datafication-of-distress"
+abstract: "Portfolio research overview of a critical literature review completed in June 2026. No original dataset or software is included."
+preferred-citation:
+  type: report
+  title: "The Datafication of Distress: Predictive Emotional Dependency, Psychological Privacy and Human Agency in AI Mental-Health Companions"
+  authors:
+    - family-names: "Lillo Aguirre"
+      given-names: "Joan"
+  year: 2026
+  month: 6
+  url: "https://github.com/joanlilloaguirre/datafication-of-distress"
+  notes: "Academic critical review developed during postgraduate studies at Technological University Dublin; not peer reviewed."
